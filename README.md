@@ -1,6 +1,6 @@
 # HM Agro – Plough Manufacturing Management
 
-Spring Boot 3.5 / Java 21 / PostgreSQL / Thymeleaf application.
+Spring Boot 3.5 / Java 25 / PostgreSQL / Thymeleaf application.
 
 ## Included in this starter
 - Dashboard for parts, raw materials, active production orders and low-stock alerts.
@@ -11,7 +11,7 @@ Spring Boot 3.5 / Java 21 / PostgreSQL / Thymeleaf application.
 - Standard workflow: Material Planning → Cutting → Drilling → Bending/Forming → Machining → Fabrication → Welding → Sub-Assembly → Final Assembly → Quality Inspection → Painting → Tagging → Finished Goods.
 
 ## Requirements
-- Java 21
+- Java 25
 - Maven 3.9+
 - PostgreSQL 14+
 
